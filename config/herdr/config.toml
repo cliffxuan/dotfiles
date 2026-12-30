@@ -122,3 +122,5 @@ key = "prefix+ctrl+v"
 type = "shell"
 command = "herdr-paste-image"
 
+[experimental]
+kitty_graphics = true

@@ -1,4 +1,5 @@
 {
+  "terminal.integrated.enableImages": true,
   "go.useLanguageServer": true,
   "editor.suggestSelection": "first",
   "workbench.editorAssociations": {
